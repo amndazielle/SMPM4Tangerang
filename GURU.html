@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Team</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        :root{--primary:#0b6efd}
+
+        /* NAVBAR */
+        .header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(0,0,0,0.45);position:relative;z-index:10}
+        .brand{display:flex;align-items:center;gap:12px}
+        .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+        .brand-text{line-height:1}
+        .site-title{font-weight:800;font-size:18px;color:#fff}
+        .site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+        .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+        .rect-action{background:rgba(255,255,255,0.95);border:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;color:#000}
+        .rect-action:hover{box-shadow:0 6px 18px rgba(11,110,253,0.12)}
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        p.subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .team-member {
+            width: 200px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 12px;
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+        }
+
+        .team-member img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 18px;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .role {
+            color: #777;
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 14px 10px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="brand">
+            <img src="LOGONOBG.png" alt="Logo">
+            <div class="brand-text">
+                <div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+                <div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <a class="rect-action" href="index.html">Home</a>
+            <a class="rect-action" href="GALLERY.html">Gallery</a>
+            <a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+            <a class="rect-action" href="ESKUL.html">Eskul</a>
+            <a class="rect-action" href="KONTAK.html">Kontak</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Guru Utama SMPM 4 Tangerang</h1>
+        <p class="subtitle"></p>
+
+        <div class="team">
+
+            <!-- Team 1 -->
+            <div class="team-member">
+                <img src="buyati md.jpg" alt="Person 1">
+                <div class="name">YATI EMILYANA, S.Pd</div>
+                <div class="role">WAKA. KURIKULUM</div>
+            </div>
+
+            <!-- Team 2 -->
+            <div class="team-member">
+                <img src="pabayu md.jpg" alt="Person 2">
+                <div class="name">WAHYUDIN, S.Pd</div>
+                <div class="role">WAKA. KESISWAAN</div>
+            </div>
+
+            <!-- Team 3 -->
+            <div class="team-member">
+                <img src="payadi md.jpg" alt="Person 3">
+                <div class="name">RUCHYADI, S.T</div>
+                <div class="role">WAKA. SARPRAS</div>
+            </div>
+
+            <!-- Team 4 -->
+            <div class="team-member">
+                <img src="busuci md.jpg" alt="Person 1">
+                <div class="name">SUCI INDAH WATI, S.Pd</div>
+                <div class="role">WAKA. HUMAS</div>
+            </div>
+
+            <!-- Team 5 -->
+            <div class="team-member">
+                <img src="bumaryun md.jpg" alt="Person 2">
+                <div class="name">MARYUNIH</div>
+                <div class="role">KEPALA. TATA USAHA</div>
+            </div>
+
+            <!-- Team 6 -->
+            <div class="team-member">
+                <img src="bufitria.jpg" alt="Person 3">
+                <div class="name">FITRIA CHOIRU KOMARIYAH, S.Kom</div>
+                <div class="role">OPERATOR SEKOLAH</div>
+            </div>
+
+            <!-- Team 7 -->
+            <div class="team-member">
+                <img src="busiti.jpg" alt="Person 1">
+                <div class="name">SITI JARIAH</div>
+                <div class="role">STAF TU</div>
+            </div>
+
+            <!-- Team 8 -->
+            <div class="team-member">
+                <img src="pafazlur md.jpg" alt="Person 2">
+                <div class="name">FAZLUR IHZA, S.Pd</div>
+                <div class="role">STAF TU</div>
+            </div>
+
+             <!-- Team 9 -->
+            <div class="team-member">
+                <img src="buyuni md.jpg" alt="Person 3">
+                <div class="name">YUNI FIRLIAN, S.E</div>
+                <div class="role">KEPALA PERPUSTAKAAN</div>
+            </div>
+
+            <!-- Team 10 -->
+            <div class="team-member">
+                <img src="pakahfi md.jpg" alt="Person 1">
+                <div class="name">ASHABUL KAHFI, S.Pd</div>
+                <div class="role">PEMBINA IPM</div>
+            </div>
+
+            <!-- Team 11 -->
+            <div class="team-member">
+                <img src="buleta md.jpg" alt="Person 2">
+                <div class="name">LETA DOBIYANTI, S.Kom</div>
+                <div class="role">BENDAHARA SEKOLAH</div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>©2025 Amanda Ayu Kusuma</footer>
+
+</body>
+
+</html>

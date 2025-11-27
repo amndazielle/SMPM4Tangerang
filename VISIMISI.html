@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visi Misi</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-top: 40px;
+            color: #333;
+            font-weight: 800;
+        }
+
+        p.subtitle {
+            color: #777;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        .services-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            width: 300px;
+            text-align: center;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 14px;
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+        }
+
+        :root{--primary:#0b6efd}
+
+        /* NAVBAR */
+        .header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(0,0,0,0.45);position:relative;z-index:10}
+        .brand{display:flex;align-items:center;gap:12px}
+        .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+        .brand-text{line-height:1}
+        .site-title{font-weight:800;font-size:18px;color:#fff}
+        .site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+        .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+        .rect-action{background:rgba(255,255,255,0.95);border:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;color:#000}
+        .rect-action:hover{box-shadow:0 6px 18px rgba(11,110,253,0.12)}
+
+        .icon-circle {
+            width: 100px;
+            height: 100px;
+            background: #f2b302;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            font-size: 56px;
+            color: white;
+        }
+
+        .service-title {
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .service-text {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        @media(max-width: 768px) {
+            .services-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .service-box {
+                width: 100%;
+            }
+        }
+
+        footer {
+            padding: 14px 10px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="brand">
+            <img src="LOGONOBG.png" alt="Logo">
+            <div class="brand-text">
+                <div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+                <div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <a class="rect-action" href="index.html">Home</a>
+            <a class="rect-action" href="GALLERY.html">Gallery</a>
+            <a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+            <a class="rect-action" href="ESKUL.html">Eskul</a>
+            <a class="rect-action" href="KONTAK.html">Kontak</a>
+        </div>
+    </div>
+
+    <h1>Visi & Misi</h1>
+
+    <div class="services-container">
+
+        <!-- 1 -->
+        <div class="service-box">
+            <div class="icon-circle">🎯</div>
+            <div class="service-title">VISI</div>
+            <div class="service-text">
+                “SEKOLAH YANG BERKARAKTER ISLAMI, BERJIWA WIRAUSAHA, UNGGUL DALAM IPTEK”.
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="service-box">
+            <div class="icon-circle">📌</div>
+            <div class="service-title">MISI</div>
+            <div class="service-text">
+                membentuk siswa yang memiliki karakter sesuai dengan ajaran Islam, berakhlak mulia, berjiwa mandiri dan mampu berkompetisi dalam dunia yang sarat dengan persaingan di era teknologi.
+            </div>
+        </div>
+
+    </div>
+
+    <footer>©2025 Amanda Ayu Kusuma</footer>
+
+</body>
+
+</html>

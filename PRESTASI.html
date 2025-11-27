@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+            font-size: 36px;
+            color: #333;
+            font-weight: 800;
+        }
+
+        p.subtitle {
+            color: #888;
+            margin-bottom: 40px;
+        }
+
+        .portfolio-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto 60px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .item {
+            background: rgba(255, 255, 255, 0.78);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+        }
+
+        :root{--primary:#0b6efd}
+
+        /* NAVBAR */
+        .header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(0,0,0,0.45);position:relative;z-index:10}
+        .brand{display:flex;align-items:center;gap:12px}
+        .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+        .brand-text{line-height:1}
+        .site-title{font-weight:800;font-size:18px;color:#fff}
+        .site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+        .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+        .rect-action{background:rgba(255,255,255,0.95);border:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;color:#000}
+        .rect-action:hover{box-shadow:0 6px 18px rgba(11,110,253,0.12)}
+
+        .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .item-title {
+            font-size: 20px;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .item-category {
+            margin-bottom: 20px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .portfolio-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            padding: 14px 10px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="brand">
+            <img src="LOGONOBG.png" alt="Logo">
+            <div class="brand-text">
+                <div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+                <div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <a class="rect-action" href="index.html">Home</a>
+            <a class="rect-action" href="GALLERY.html">Gallery</a>
+            <a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+            <a class="rect-action" href="ESKUL.html">Eskul</a>
+            <a class="rect-action" href="KONTAK.html">Kontak</a>
+        </div>
+    </div>
+
+    <h1>Prestasi MUPATA</h1>
+    <p class="subtitle"></p>
+
+    <div class="portfolio-container">
+
+        <!-- 1 -->
+        <div class="item">
+            <img src="MANIC.png" alt="">
+            <div class="item-title">Diterima di MAN UNGGULAN</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 2 -->
+        <div class="item">
+            <img src="WIN.png" alt="">
+            <div class="item-title">Lomba Story Telling Bahasa Inggris</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 3 -->
+        <div class="item">
+            <img src="WINN.png" alt="">
+            <div class="item-title">OMBN Mapel IPS</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 4 -->
+        <div class="item">
+            <img src="WINNN.png" alt="">
+            <div class="item-title">Penyerahan Trophy GSI</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 5 -->
+        <div class="item">
+            <img src="WINNNNN.png" alt="">
+            <div class="item-title">Peraih Medali Perak & Perunggu</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 6 -->
+        <div class="item">
+            <img src="WINNNNNN.png" alt="">
+            <div class="item-title">O2SN OSN</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 7 -->
+        <div class="item">
+            <img src="WINNNNNNN.png" alt="">
+            <div class="item-title">Gala Siswa Indonesia</div>
+            <div class="item-category"></div>
+        </div>
+
+        <!-- 8 -->
+        <div class="item">
+            <img src="WINNNNNNNN.png" alt="">
+            <div class="item-title">Popda Banten 2024</div>
+            <div class="item-category"></div>
+        </div>
+
+    </div>
+
+    <footer>©2025 Amanda Ayu Kusuma</footer>
+
+</body>
+
+</html>
+

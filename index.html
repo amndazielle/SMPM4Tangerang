@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>SMP - Beranda</title>
+	<style>
+		:root{--primary:#0b6efd}
+		*{box-sizing:border-box}
+		body{margin:0;font-family:Segoe UI, Roboto, Arial, sans-serif;color:#222}
+
+		/* Header */
+		.header{
+			display:flex;align-items:center;gap:16px;
+			padding:12px 20px;
+			background:rgba(0,0,0,0.45);
+			position:relative;
+			z-index:10;
+		}
+		.brand{display:flex;align-items:center;gap:12px}
+		.brand img{
+			width:64px;height:64px;
+			object-fit:cover;border-radius:8px;
+		}
+		.brand-text{line-height:1}
+		.site-title{font-weight:800;font-size:18px;color:#fff}
+		.site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+
+		.search-rect{
+			display:flex;align-items:center;gap:8px;
+			padding:8px 12px;border-radius:14px;
+			background:rgba(255,255,255,0.95);
+			flex:1;margin:0 8px;
+		}
+		.search-rect input{
+			border:1px solid #e6eefc;
+			padding:10px 12px;border-radius:10px;width:100%;
+		}
+		.search-rect button{
+			background:var(--primary);color:#fff;
+			border:none;padding:8px 12px;border-radius:10px;cursor:pointer;
+		}
+
+		.header-actions{
+			display:flex;align-items:center;gap:10px;
+		}
+		.rect-action{
+			background:rgba(255,255,255,0.95);
+			border:none;padding:10px 16px;border-radius:10px;
+			cursor:pointer;font-weight:800;font-size:15px;
+			text-decoration:none;color:#000;
+		}
+		.rect-action:hover{
+			box-shadow:0 6px 18px rgba(11,110,253,0.12);
+		}
+
+		/* Hero Section */
+		.hero{
+			position:relative;min-height:100vh;
+			display:flex;flex-direction:column;
+			background:url('smpmd.png') center/cover no-repeat;
+		}
+		.hero-overlay{
+			background:rgba(0,0,0,0.55);
+			flex:1;display:flex;flex-direction:column;
+		}
+		.hero-center{
+			flex:1;display:flex;align-items:center;justify-content:center;
+		}
+		.hero .title{color:#fff;text-align:center}
+		.hero .title h1{font-size:36px;margin:0}
+
+		.transparent-box{
+			display:flex;gap:20px;padding:18px;border-radius:16px;
+			background:rgba(255,255,255,0.4);
+			backdrop-filter:blur(6px);
+		}
+		.emoji-btn{
+			background:#fff;border:none;padding:18px;
+			min-width:140px;min-height:140px;border-radius:16px;
+			display:flex;flex-direction:column;align-items:center;
+			justify-content:center;font-size:20px;
+			text-align:center;text-decoration:none;color:#000;
+		}
+
+		/* Info row */
+		.info-row{
+			display:flex;gap:20px;width:92%;max-width:1200px;
+			margin:18px auto;padding:36px;border-radius:12px;
+			background:rgba(255,255,255,0.35);
+		}
+
+		footer{
+			padding:14px 10px;
+			text-align:center;
+			color:rgba(0,0,0,0.6);
+			font-size:14px;
+		}
+		footer.fixed-bottom{
+			position:fixed;left:0;right:0;bottom:0;
+			background:rgba(255,255,255,0.85);
+			backdrop-filter:blur(4px);
+			z-index:60;
+		}
+	</style>
+</head>
+
+<body>
+
+	<!-- NAVBAR -->
+	<div class="header">
+		<div class="brand">
+			<img src="LOGONOBG.png">
+			<div class="brand-text">
+				<div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+				<div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+			</div>
+		</div>
+
+		<div class="search-rect">
+			<input placeholder="Cari di website...">
+			<button>Search</button>
+		</div>
+
+		<div class="header-actions">
+			<a class="rect-action" href="GALLERY.html">Gallery</a>
+			<a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+			<a class="rect-action" href="ESKUL.html">Eskul</a>
+			<a class="rect-action" href="KONTAK.html">Kontak</a>
+		</div>
+	</div>
+
+	<!-- HERO -->
+	<div class="hero">
+		<div class="hero-overlay">
+
+			<div class="hero-center">
+				<div class="title">
+					<h1>SMP Muhammadiyah 4 Tangerang</h1>
+					<p>"Sekolahnya para Juara yang Berakhlak Mulia"</p>
+				</div>
+			</div>
+
+			<!-- Button Box -->
+			<div style="display:flex;justify-content:center;padding:100px 80px 130px 80px">
+				<div class="transparent-box">
+					<a class="emoji-btn" href="GURU.html">👩‍🏫👨‍🏫<span>Nama Guru</span></a>
+					<a class="emoji-btn" href="BERITA.html">📰<span>Berita Sekolah</span></a>
+					<a class="emoji-btn" href="PRESTASI.html">🏆🏅<span>Prestasi</span></a>
+				</div>
+			</div>
+
+			<!-- Info Box -->
+			<div style="display:flex;justify-content:center;padding:140px">
+				<div class="info-row">
+					<div style="flex:1">
+						<p>
+							Assalamu’alaikum Warahmatullahi Wabarakatuh.
+
+Puji Syukur kita panjatkan hanya kepada Allah SWT, sholawat dan salam kita panjatkan kepada Rasulallah dan seluruh pengikut ajaran yang dibawanya. Dari keprihatinan yang sangat mendalam para tokoh Pendidikan Muhammadiyah di Cipondoh melihat keadaan masyarakat yang masih tertinggal karena Pendidikan mereka yang rendah dan keadaan ekonomi masyarakat yang sanga terbatas, sehingga sulit untuk melanjutkan ke jenjang Pendidikan yang lebih tinggi karena keterbatasan biaya dan akses transportasi. Maka pada saat itu para tokoh Pendidikan Muhammadiyah dengan sumber daya yang sangat terbatas berikhtiar membangun SMP Muhammadiyah untuk membantu Masyarakat yang rata-rata memiliki keterbatasan dalam banyak hal. Dan alhamdulilah pada tahun 1973 SMP Muhammadiyah 36 Cipondoh yang merupakan sekolah SMP pertama di kecamatan Cipondoh (saat itu masih bergabung antara Cipondoh dan Pinang).
+						</p>
+					</div>
+					<div style="text-align:center">
+						<img src="kepalamd.png" style="max-width:160px;border-radius:10px">
+						<div style="font-weight:800;color:var(--primary);margin-top:8px">
+							Kepala SMPM4 – Rahmat, SE.MM
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+
+	<footer class="fixed-bottom">©2025 Amanda Ayu Kusuma</footer>
+
+</body>
+</html>

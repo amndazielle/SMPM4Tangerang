@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekstrakurikuler</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: #0bb07b;
+            margin: 10px auto 20px;
+            border-radius: 10px;
+        }
+
+        p.subtitle {
+            color: #777;
+            width: 70%;
+            max-width: 600px;
+            margin: 0 auto 50px;
+            font-size: 14px;
+        }
+
+        .services-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            padding-bottom: 50px;
+        }
+
+        .box {
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.75);
+            border-radius: 12px;
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+        }
+
+        .icon {
+            font-size: 45px;
+            color: #0bb07b;
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .text {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        @media(max-width: 900px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 500px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            padding: 14px 10px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        :root{--primary:#0b6efd}
+
+        /* NAVBAR */
+        .header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(0,0,0,0.45);position:relative;z-index:10}
+        .brand{display:flex;align-items:center;gap:12px}
+        .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+        .brand-text{line-height:1}
+        .site-title{font-weight:800;font-size:18px;color:#fff}
+        .site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+        .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+        .rect-action{background:rgba(255,255,255,0.95);border:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;color:#000}
+        .rect-action:hover{box-shadow:0 6px 18px rgba(11,110,253,0.12)}
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="brand">
+            <img src="LOGONOBG.png" alt="Logo">
+            <div class="brand-text">
+                <div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+                <div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <a class="rect-action" href="index.html">Home</a>
+            <a class="rect-action" href="GALLERY.html">Gallery</a>
+            <a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+            <a class="rect-action" href="ESKUL.html">Eskul</a>
+            <a class="rect-action" href="KONTAK.html">Kontak</a>
+        </div>
+    </div>
+    <h1>EKSTRAKURIKULER MUPATA</h1>
+    <div class="divider"></div>
+
+
+    <div class="services-grid">
+
+        <!-- 1 -->
+        <div class="box">
+            <div class="icon">🥋</div>
+            <div class="title">Tapak Suci</div>
+        </div>
+
+        <!-- 2 -->
+        <div class="box">
+            <div class="icon">⚽</div>
+            <div class="title">Futsal</div>
+        </div>
+
+        <!-- 3 -->
+        <div class="box">
+            <div class="icon">🚑</div>
+            <div class="title">PMR</div>
+        </div>
+
+        <!-- 4 -->
+        <div class="box">
+            <div class="icon">🏸</div>
+            <div class="title">Badminton</div>
+        </div>
+
+        <!-- 5 -->
+        <div class="box">
+            <div class="icon">🏹</div>
+            <div class="title">Panahan</div>
+        </div>
+
+        <!-- 6 -->
+        <div class="box">
+            <div class="icon">🇬🇧</div>
+            <div class="title">English Club</div>
+        </div>
+
+        <!-- 7 -->
+        <div class="box">
+            <div class="icon">🔬</div>
+            <div class="title">KIR</div>
+        </div>
+
+        <!-- 8 -->
+        <div class="box">
+            <div class="icon">🏐</div>
+            <div class="title">Voli</div>
+        </div>
+
+         <!-- 9 -->
+        <div class="box">
+            <div class="icon">🏕️</div>
+            <div class="title">Hizbul Wathon</div>
+        </div>
+
+         <!-- 10 -->
+        <div class="box">
+            <div class="icon">🎤</div>
+            <div class="title">Band & Vokal</div>
+        </div>
+
+         <!-- 11 -->
+        <div class="box">
+            <div class="icon">➗</div>
+            <div class="title">Bina Matematika</div>
+        </div>
+
+         <!-- 12 -->
+        <div class="box">
+            <div class="icon">🏀</div>
+            <div class="title">Basket</div>
+        </div>
+
+         <!-- 13 -->
+        <div class="box">
+            <div class="icon">🧗</div>
+            <div class="title">Climbing</div>
+        </div>
+
+         <!-- 14 -->
+        <div class="box">
+            <div class="icon">🚣</div>
+            <div class="title">Dayung</div>
+        </div>
+    </div>
+
+    <footer>©2025 Amanda Ayu Kusuma</footer>
+
+</body>
+</html>
+

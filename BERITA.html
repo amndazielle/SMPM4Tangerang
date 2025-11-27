@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Team</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('bglain.jpg') center/cover no-repeat fixed;
+            text-align: center;
+        }
+
+        :root{--primary:#0b6efd}
+
+        /* NAVBAR */
+        .header{display:flex;align-items:center;gap:16px;padding:12px 20px;background:rgba(0,0,0,0.45);position:relative;z-index:10}
+        .brand{display:flex;align-items:center;gap:12px}
+        .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+        .brand-text{line-height:1}
+        .site-title{font-weight:800;font-size:18px;color:#fff}
+        .site-sub{font-size:12px;color:rgba(255,255,255,0.9)}
+        .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+        .rect-action{background:rgba(255,255,255,0.95);border:none;padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:15px;text-decoration:none;color:#000}
+        .rect-action:hover{box-shadow:0 6px 18px rgba(11,110,253,0.12)}
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        p.subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .team-member {
+            width: 220px;
+            /* susun konten vertikal, beri padding untuk ruang */
+            box-sizing: border-box;
+            padding: 12px;
+            background: rgba(255,255,255,0.78);
+            border-radius: 12px;
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            box-shadow: 0 8px 22px rgba(15,23,42,0.06);
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            text-align:left;
+        }
+
+        .team-member img {
+            width:100%;
+            height:140px;
+            border-radius:10px;
+            object-fit:cover;
+            display:block;
+        }
+
+        .team-member .name {
+            font-size:16px;
+            margin-top:12px;
+
+            color:#1f2937;
+            text-align:left;
+            line-height:1.2;
+            max-height:3.6em; /* batasi sekitar 3 baris */
+            overflow:hidden;
+        }
+
+        .team-member .role {
+            color:#6b7280;
+            font-size:13px;
+            margin-top:8px;
+            text-align:left;
+            max-height:6.6em; /* batasi sekitar 6 baris */
+            overflow:hidden;
+        }
+
+        footer {
+            padding: 14px 10px;
+            text-align: center;
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        .name {
+            font-size: 18px;
+            margin-top: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .role {
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="header">
+        <div class="brand">
+            <img src="LOGONOBG.png" alt="Logo">
+            <div class="brand-text">
+                <div class="site-title">SMP Muhammadiyah 4 Tangerang</div>
+                <div class="site-sub">Jl. H. Maulana Hasanudin No.63, Cipondoh Tangerang</div>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <a class="rect-action" href="index.html">Home</a>
+            <a class="rect-action" href="GALLERY.html">Gallery</a>
+            <a class="rect-action" href="VISIMISI.html">Visi & Misi</a>
+            <a class="rect-action" href="ESKUL.html">Eskul</a>
+            <a class="rect-action" href="KONTAK.html">Kontak</a>
+        </div>
+    </div>
+    <div class="container">
+        <h1>Berita MUPATA</h1>
+
+        <div class="team">
+
+            <!-- Team 1 -->
+            <div class="team-member">
+                <img src="kemah.jpg" alt="Person 1">
+                <div class="name">Perkemahan pengukuhan pengenal Qobilah mas mansur siswa kelas 7</div>
+                <div class="role">Siswa SMP Muhammadiyah 4 Tangerang diajak untuk merasakan pengalaman seru berkemah di alam bebas melalui kegiata Camping HW . Acara yang berlangsung selama dua hari pada tanggal 05-06 Oktober 2024  ini diikuti oleh seluruh siswa kelas VII.</div>
+            </div>
+
+            <!-- Team 2 -->
+            <div class="team-member">
+                <img src="outclass.jpg" alt="Person 2">
+                <div class="name">OUTING CLASS
+SISWA KELAS 8
+                </div>
+                <div class="role">kegiatan outing class ke LPKA Kelas 1 Tangerang dilaksanakan tanggal 7 Februari 2024,  Tujuan dilaksanakan kegiatan ini adalah pertama, peserta didik belajar tentang norma, sanksi dan hukum yang berlaku pada anak.</div>
+            </div>
+
+            <!-- Team 3 -->
+            <div class="team-member">
+                <img src="p5.jpg" alt="Person 3">
+                <div class="name">KEGIATAN P5
+SISWA KELAS 7,8,9</div>
+                <div class="role">Dalam rangka kegiatan Proyek Penguatan Profil Pelajar Pancasila (P5) kelas VII,VIII dan market day kelas IX SMP Muhammadiyah 4 Tangerang  yang berlangsung dari tanggal 21-22  Februari 2024, diadakan Gelar Karya dengan Tema Aku cinta keberagaman.</div>
+            </div>
+
+            <!-- Team 4 -->
+            <div class="team-member">
+                <img src="p5 lagi.jpg" alt="Person 1">
+                <div class="name">GELAR KARYA P5 BANGUNLAH JIWA RAGA & GAYA HIDUP BERKELANJUTAN</div>
+                <div class="role">Proyek Penguatan Profil Pelajar Pancasila yang memiliki beberapa tema, salah satunya adalah “Bangunlah Jiwa dan Raganya” dan “Mengenal Gaya Hidup Berkelanjutan” </div>
+            </div>
+
+            <!-- Team 5 -->
+            <div class="team-member">
+                <img src="tahfidz.jpg" alt="Person 2">
+                <div class="name">WISUDA TAHFIDZ
+ANGKATAN KE-4</div>
+                <div class="role">76 pelajar SMP Muhammdiyah 4 Tangerang melakukan wisuda setelah dinyatakan lulus tahfidz Juz 29 dan 30. Pada tanggal 25 Februari 2024 jam 08.00 s/d 12.00.wib Proses wisuda yang berlangsung di halaman komplek Pendidikan perguruan Muhammadiyah cipondoh itu mengundang haru.</div>
+            </div>
+
+            <!-- Team 6 -->
+            <div class="team-member">
+                <img src="panah.jpg" alt="Person 3">
+                <div class="name">PANAHAN TINGKAT PROVINSI JAWA BARAT</div>
+                <div class="role">pada tanggal 28-29 September 2024. Acara ini diadakan di lapangan panahan SMP Muhammadiyah 8 dan diikuti oleh 700 peserta dari berbagai wilayah di Jawa Barat, termasuk Bandung, Bogor, Depok, Jakarta, Purwakarta, Cimahi, Kabupaten Bandung Barat, dan daerah lainnya.</div>
+            </div>
+
+            <!-- Team 7 -->
+            <div class="team-member">
+                <img src="gemilang.jpg" alt="Person 1">
+                <div class="name">Prestasi Gemilang Kontingen Tangerang di Olimpiade Muhammadiyah Berprestasi Nasional 2025</div>
+                <div class="role">Kabar menggembirakan datang dari ajang Olimpiade Muhammadiyah Berprestasi Nasional (OMBN) 2025 yang diselenggarakan oleh Majelis Pendidikan Dasar Menengah dan Pendidikan Nonformal Pimpinan Pusat. Ajang bergengsi ini dihadiri oleh ribuan peserta dari berbagai sekolah dan madrasah Muhammadiyah se-Indonesia.</div>
+            </div>
+
+            <!-- Team 8 -->
+            <div class="team-member">
+                <img src="silatuh.jpg" alt="Person 2">
+                <div class="name">Silaturahim keluarga besar muhammadiyah cabang cipondoh</div>
+                <div class="role">Ketua Pimpinan Pusat Muhammadiyah, Kiai Saad Ibrahim, menghadiri silaturahmi Keluarga Besar Muhammadiyah Cabang Cipondoh, Kota Tangerang pada Ahad (13/4).</div>
+            </div>
+
+            <!-- Team 9 -->
+            <div class="team-member">
+                <img src="camp.jpg" alt="Person 3">
+                <div class="name">Camping Hizbul Wathon Pengukuhan pengenal Qobilah Mas mansur</div>
+                <div class="role">kembali lagi Siswa SMP Muhammadiyah 4 Tangerang rutin setiap tahun untuk merasakan pengalaman seru berkemah di alam bebas melalui kegiata Camping HW dengan tema “Menanamkan nilai-nilai islam, membentuk karakter disiplin, mandiri, dan kepemimpinan, serta mempererat silaturahmi dan kekompakan antar anggota.</div>
+            </div>
+        </div>
+    </div>
+
+        <footer>©2025 Amanda Ayu Kusuma</footer>
+
+    </body>
+
+    </html>
